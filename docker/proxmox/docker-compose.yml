@@ -37,7 +37,7 @@ services:
 
   tailscale:
     <<: *common-keys-apps
-    image: tailscale/tailscale:v1.102.3@sha256:51fec4863144d6ba0a22504cfb455d020ee0307d0c04eb48f5afee63390bdba0
+    image: tailscale/tailscale:v1.106.5@sha256:dcae45e1cf597d5712df0325af851d1992af51fa8eec8dda2ce19cd30e42b190
     container_name: tailscale-minecraft
     deploy:
       resources:
