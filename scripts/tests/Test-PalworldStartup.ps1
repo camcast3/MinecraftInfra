@@ -56,7 +56,7 @@ try {
         throw 'The upstream image must not retain the retired init service.'
     }
     if ($game.image -ne
-        'thijsvanloef/palworld-server-docker:v2.8.0@sha256:a308e2eaa494f2df0448a59cb22f820ba679bd57729880528c48981a49c08870') {
+        'thijsvanloef/palworld-server-docker:v2.8.2@sha256:e00fdb67c15d9796831d26a33580360d87c17a8aefb5bb9d0845977941b74a2b') {
         throw 'Palworld must use the reviewed, digest-pinned upstream image.'
     }
     if ($game.network_mode -ne 'service:tailscale') {
