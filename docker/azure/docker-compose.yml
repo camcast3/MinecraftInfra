@@ -94,7 +94,7 @@ services:
   #     mounted secret value.
   tailscale:
     <<: *common-keys-apps
-    image: tailscale/tailscale:v1.102.5@sha256:08a1bc6c82fee62d1a135788fb67fefa9d22deea3830e8a45ebe1a3cb116e325
+    image: tailscale/tailscale:v1.106.6@sha256:320b8f8a9adcec597b44350b2e7eac78a7d0736b58853c49b9ec1d0da2c4a68b
     container_name: tailscale-proxy
     cap_drop:
       - ALL
