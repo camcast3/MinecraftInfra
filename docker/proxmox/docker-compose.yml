@@ -13,7 +13,7 @@ x-common-keys-apps: &common-keys-apps
 
 x-backup-common: &backup-common
   <<: *common-keys-apps
-  image: itzg/mc-backup:2026.12.2@sha256:7ba7f3cd78bb5f0dbb06428e5da526b8af45eb22f4782b9f6c41e4bd5c5e8e4f
+  image: itzg/mc-backup:2026.12.4@sha256:475043961e4d78df7bf8d79e9db85f73819549e7cb81a0468ec558ea3a307790
   network_mode: "service:tailscale"
   depends_on:
     craft-to-exile-2:
@@ -208,7 +208,7 @@ services:
 
   backup-health:
     <<: *common-keys-apps
-    image: itzg/mc-backup:2026.12.2@sha256:7ba7f3cd78bb5f0dbb06428e5da526b8af45eb22f4782b9f6c41e4bd5c5e8e4f
+    image: itzg/mc-backup:2026.12.4@sha256:475043961e4d78df7bf8d79e9db85f73819549e7cb81a0468ec558ea3a307790
     container_name: mc-c2e2-backup-health
     network_mode: none
     read_only: true
