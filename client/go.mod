@@ -5,7 +5,7 @@ go 1.26.4
 require (
 	charm.land/lipgloss/v2 v2.1.1
 	github.com/spf13/cobra v1.10.2
-	golang.org/x/sys v0.47.0
+	golang.org/x/sys v0.51.0
 )
 
 require (
