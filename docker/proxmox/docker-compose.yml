@@ -65,7 +65,7 @@ services:
 
   craft-to-exile-2:
     <<: *common-keys-apps
-    image: itzg/minecraft-server:2026.12.0-java17@sha256:8b5b65a2e541e1040859ddff795df1be78535f3e61a22a9b9482866d1d7a7dc1
+    image: itzg/minecraft-server:2026.12.1-java17@sha256:afd8e35696c89ebdb2033cc4c2326b1a216c3ad8138366b7372111be619ac5f3
     container_name: mc-c2e2
     network_mode: "service:tailscale"
     tty: true
@@ -250,7 +250,7 @@ services:
     <<: *common-keys-apps
     # Reuses the MC image — rcon-cli already installed. Every 6h: warn at
     # 1h/30m/5m/1m/10s, then `stop`; restart: unless-stopped brings it back.
-    image: itzg/minecraft-server:2026.12.0-java17@sha256:8b5b65a2e541e1040859ddff795df1be78535f3e61a22a9b9482866d1d7a7dc1
+    image: itzg/minecraft-server:2026.12.1-java17@sha256:afd8e35696c89ebdb2033cc4c2326b1a216c3ad8138366b7372111be619ac5f3
     container_name: mc-restarter
     network_mode: "service:tailscale"
     depends_on:
